@@ -1,0 +1,526 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+    color: #3e3226;
+    line-height: 1.9;
+    background-color: #faf6f0;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* ヘッダー */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 44px;
+    background-color: #fff;
+    border-bottom: 1px solid #e8dfd0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 22px;
+    letter-spacing: 1px;
+    color: #6b4f3b;
+    font-weight: bold;
+}
+
+.nav-list {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-list a {
+    color: #3e3226;
+    font-size: 15px;
+    padding-bottom: 4px;
+    border-bottom: 2px solid transparent;
+    transition: 0.3s;
+}
+
+.nav-list a:hover,
+.nav-list a.active {
+    color: #8a6d4f;
+    border-bottom: 2px solid #8a6d4f;
+}
+
+/* ハンバーガーメニュー */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 28px;
+    height: 20px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    z-index: 1001;
+}
+
+.hamburger span {
+    display: block;
+    width: 100%;
+    height: 3px;
+    background-color: #6b4f3b;
+    border-radius: 2px;
+}
+
+/* メインビジュアル(トップページ) */
+.hero {
+    height: 85vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(rgba(62, 50, 38, 0.5), rgba(62, 50, 38, 0.5)), url('images/hero-bg.jpg');
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+}
+
+.hero-catch {
+    font-size: 34px;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+}
+
+.hero-sub {
+    font-size: 16px;
+    margin-bottom: 32px;
+}
+
+.hero-btn {
+    display: inline-block;
+    padding: 18px 48px;
+    background-color: #8a6d4f;
+    color: #fff;
+    border-radius: 4px;
+    font-size: 16px;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background-color: #6b4f3b;
+}
+
+/* 共通見出し */
+.section-title {
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 48px;
+    letter-spacing: 2px;
+    color: #6b4f3b;
+}
+
+/* トップ:私たちの想い */
+.top-about {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.top-about-text {
+    font-size: 16px;
+}
+
+/* トップ:施工事例プレビュー */
+.top-works {
+    background-color: #f2ebe0;
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.top-works-list {
+    max-width: 1000px;
+    margin: 0 auto 48px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.top-works-item {
+    width: 280px;
+}
+
+.top-works-photo {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 4px;
+    margin-bottom: 14px;
+    transition: 0.4s;
+}
+
+.top-works-photo:hover {
+    transform: scale(1.05);
+}
+
+.top-works-name {
+    font-size: 15px;
+    color: #6b4f3b;
+}
+
+.more-link {
+    display: inline-block;
+    font-size: 15px;
+    color: #8a6d4f;
+    border-bottom: 1px solid #8a6d4f;
+    padding-bottom: 2px;
+    transition: 0.3s;
+}
+
+.more-link:hover {
+    opacity: 0.6;
+}
+
+/* トップ:CTA */
+.top-cta {
+    text-align: center;
+    padding: 100px 20px;
+    background-color: #6b4f3b;
+    color: #fff;
+}
+
+.top-cta .section-title {
+    color: #fff;
+}
+
+.cta-btn {
+    display: inline-block;
+    padding: 18px 52px;
+    background-color: #fff;
+    color: #6b4f3b;
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.cta-btn:hover {
+    background-color: #f2ebe0;
+}
+
+/* 下層ページ共通:ページヘッダー */
+.page-hero {
+    background-color: #f2ebe0;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.page-hero-title {
+    font-size: 32px;
+    color: #6b4f3b;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.page-hero-sub {
+    font-size: 15px;
+    color: #7a6a58;
+}
+
+/* 施工事例ページ */
+.works-list-page {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 100px 20px;
+}
+
+.works-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+
+.works-card {
+    background-color: #fff;
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 4px 16px rgba(107, 79, 59, 0.08);
+}
+
+.works-photo {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.works-card-title {
+    font-size: 17px;
+    color: #6b4f3b;
+    padding: 20px 20px 8px;
+}
+
+.works-card-text {
+    font-size: 13px;
+    color: #7a6a58;
+    padding: 0 20px 24px;
+}
+
+/* サービスページ */
+.service-list-page {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 100px 20px;
+}
+
+.service-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 32px;
+    padding: 40px 0;
+    border-bottom: 1px solid #e8dfd0;
+}
+
+.service-row:last-child {
+    border-bottom: none;
+}
+
+.service-number {
+    font-size: 40px;
+    color: #d9c7ac;
+    font-weight: bold;
+    min-width: 70px;
+}
+
+.service-title {
+    font-size: 20px;
+    color: #6b4f3b;
+    margin-bottom: 12px;
+}
+
+.service-text {
+    font-size: 15px;
+    color: #5a4c3c;
+}
+
+/* 会社概要ページ */
+.company-page {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 100px 20px;
+}
+
+.company-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.company-table th,
+.company-table td {
+    text-align: left;
+    padding: 20px 16px;
+    border-bottom: 1px solid #e8dfd0;
+    font-size: 15px;
+}
+
+.company-table th {
+    width: 160px;
+    color: #6b4f3b;
+    font-weight: bold;
+    vertical-align: top;
+}
+
+/* お客様の声ページ */
+.voice-page {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 100px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.voice-page-item {
+    background-color: #fff;
+    padding: 36px 32px;
+    border-radius: 6px;
+    border-left: 4px solid #8a6d4f;
+}
+
+.voice-page-text {
+    font-size: 15px;
+    margin-bottom: 16px;
+}
+
+.voice-page-name {
+    font-size: 13px;
+    color: #8a6d4f;
+    text-align: right;
+}
+
+/* お問い合わせページ */
+.contact-page {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 100px 20px;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-size: 14px;
+    color: #6b4f3b;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group textarea {
+    padding: 14px 16px;
+    border: 1px solid #d9c7ac;
+    border-radius: 4px;
+    font-size: 15px;
+    font-family: inherit;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #8a6d4f;
+}
+
+.submit-btn {
+    padding: 16px;
+    background-color: #8a6d4f;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    background-color: #6b4f3b;
+}
+
+/* フッター */
+.footer {
+    background-color: #3e3226;
+    color: #d9c7ac;
+    text-align: center;
+    padding: 60px 20px 30px;
+}
+
+.footer-logo {
+    font-size: 20px;
+    color: #fff;
+    margin-bottom: 24px;
+}
+
+.footer-nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    list-style: none;
+    gap: 24px;
+    margin-bottom: 30px;
+}
+
+.footer-nav a {
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.footer-nav a:hover {
+    color: #fff;
+}
+
+.footer-copy {
+    font-size: 12px;
+    opacity: 0.7;
+}
+
+/* アニメーション */
+.fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* スマホ対応 */
+@media (max-width: 768px) {
+    .hamburger {
+        display: flex;
+    }
+
+    .nav {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 70%;
+        height: 100vh;
+        background-color: #fff;
+        transition: right 0.4s ease;
+        display: flex;
+        align-items: center;
+    }
+
+    .nav.active {
+        right: 0;
+    }
+
+    .nav-list {
+        flex-direction: column;
+        gap: 28px;
+        width: 100%;
+        text-align: center;
+    }
+
+    .hero-catch {
+        font-size: 24px;
+    }
+
+    .works-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .service-row {
+        flex-direction: column;
+        gap: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .works-grid {
+        grid-template-columns: 1fr;
+    }
+}
